@@ -1,8 +1,9 @@
 # v2ray-sub
 
-Auto-tested free v2ray configs. Pipeline: fetch 4 sources → TCP test → random sample per source → real xray latency → download speed → exit-IP cleanliness → 0–10 score.
+ONE subscription file, refreshed automatically (hourly tests + daily Iran tests):
 
-**IP cleanliness data by [IPOK](https://ipok.io)** (free batch API) with ip-api.com fallback.
+**https://raw.githubusercontent.com/Abol-Ghasem/v2ray-sub/main/all.txt**
 
-Files: `top10.txt`, `top100.txt` (plain URI list), `top100_sub.txt` (base64), `all.txt` (combined), `top_ir.txt`.
-Label format: `{score} - IP clean {rate}% - {speed}mb/s`
+Naming: `FLAG (CC) - score - clean CR% - speed`
+
+ipok.io clean-IP data — attribution required by their policy.
